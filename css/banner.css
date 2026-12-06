@@ -1,0 +1,192 @@
+/* banner.css: animated Virgo constellation title banner. Loaded on EVERY page, after layout.css. */
+
+.title-banner-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    margin-bottom: 100px;
+}
+
+.title-banner {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 40px;
+    width: fit-content;
+    border-radius: 12px;
+    background: none;
+    transform: scale(1.8);
+    opacity: 0;
+    animation: virgoZoomIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.virgo-constellation {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 145%;
+    height: 190%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.virgo-constellation stroke,
+.virgo-constellation line,
+.virgo-constellation polyline {
+    fill: none;
+    stroke: #0d1e5a46;
+    stroke-width: 1;
+    stroke-dasharray: 400;
+    stroke-dashoffset: 400;
+    animation: drawConstellation 1.2s ease forwards 0.2s;
+}
+
+.virgo-constellation circle {
+    fill: #000000d7;
+    filter: drop-shadow(0 0 15px rgb(0, 0, 0));
+    opacity: 0;
+    transform-origin: center;
+    animation:
+        starPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards 0.8s,
+        starTwinkleBlack 3s ease-in-out infinite alternate 1.3s;
+}
+
+.virgo-constellation circle:nth-child(even) {
+    animation-delay: 0.8s, 1.8s;
+}
+
+.virgo-constellation circle.bright-star {
+    fill: #000000d7;
+    filter: drop-shadow(0 0 15px rgb(0, 0, 0));
+}
+
+.virgo-constellation circle.spica {
+    fill: #000000d7;
+    filter: drop-shadow(0 0 15px rgb(0, 0, 0));
+    animation-duration: 0.5s, 2s;
+}
+
+.cosmic-text {
+    position: relative;
+    z-index: 2;
+    color: #3E5E7F;
+    font-size: 90px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    letter-spacing: 28px;
+    padding-left: 28px;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.319);
+    transition: color 0.3s ease;
+}
+
+@keyframes virgoZoomIn {
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes drawConstellation {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes starPop {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.8));
+    }
+    50% {
+        opacity: 0.4;
+        transform: scale(0.75);
+        filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.2));
+    }
+}
+
+@keyframes starTwinkleBlack {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.8));
+    }
+    50% {
+        opacity: 0.4;
+        transform: scale(0.75);
+        filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.2));
+    }
+}
+
+body.dark-theme .title-banner {
+    background: none;
+}
+
+body.dark-theme .cosmic-text {
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+body.dark-theme .virgo-constellation stroke,
+body.dark-theme .virgo-constellation line,
+body.dark-theme .virgo-constellation polyline {
+    stroke: rgba(255, 255, 255, 0.25);
+}
+
+body.dark-theme .virgo-constellation circle {
+    fill: rgba(255, 255, 255, 0.95);
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.8));
+    animation:
+        starPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards 0.8s,
+        starTwinkle 3s ease-in-out infinite alternate 1.3s;
+}
+
+body.dark-theme .virgo-constellation circle.bright-star {
+    fill: #ffffff;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 1));
+}
+
+body.dark-theme .virgo-constellation circle.spica {
+    fill: #e3efff;
+    filter: drop-shadow(0 0 10px rgba(169, 198, 232, 1));
+}
+
+@media (max-width: 768px) {
+    /* ── About banner ── */
+
+    .cosmic-text {
+        font-size: 52px;
+        letter-spacing: 14px;
+        padding-left: 14px;
+    }
+
+    .title-banner { transform: scale(1.3); }
+}
+
+@media (max-width: 480px) {
+    .cosmic-text {
+        font-size: 32px;
+        letter-spacing: 8px;
+        padding-left: 8px;
+    }
+
+    .title-banner {
+        transform: scale(1.1);
+        padding: 6px 20px;
+    }
+
+    .title-banner-container {
+        margin-top: 50px;
+        margin-bottom: 60px;
+    }
+}

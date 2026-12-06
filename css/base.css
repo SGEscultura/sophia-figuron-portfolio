@@ -1,0 +1,68 @@
+/* base.css: global reset, body, heading defaults and overflow guard. Loaded on EVERY page, first. */
+
+h1 {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #3E5E7F;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.319);
+    transition: color 0.3s ease;
+}
+
+body {
+    background: radial-gradient(circle, #759dc8, #C9DDF1);
+    margin: 0;
+    padding: 140px 40px 40px 40px;
+    min-height: 100vh;
+    transition: background 0.3s ease;
+}
+
+body.dark-theme {
+    background: radial-gradient(circle, #2a3d54, #090d12);
+}
+
+body.dark-theme h1 {
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Global viewport constraint to prevent accidental horizontal shifting */
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+    h1 { font-size: 72px; }
+}
+
+@media (max-width: 768px) {
+    /* Body padding */
+
+    body {
+        padding: 120px 20px 40px 20px;
+    }
+
+    /* ── Hero h1 ── */
+
+    h1 { font-size: 52px; }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 110px 14px 32px 14px;
+    }
+
+    h1 { font-size: 36px; }
+}
