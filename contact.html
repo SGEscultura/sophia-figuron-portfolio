@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset ="UTF-8">
+        <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>CONTACT | SOPHIA FIGURON PORTFOLIO</title>
+        <meta name="description" content="Contact Sophia Figuron by email or through the contact form, or find her on GitHub, LinkedIn, and Facebook.">
+        <link rel="icon" href="images/logo.png">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/banner.css">
+        <link rel="stylesheet" href="css/contact.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/icon.png" alt="Sophia Figuron - Home">
+                </a>
+                
+                <div class="nav-links">
+                    <a href="index.html">HOME</a>
+                    <a href="about.html">ABOUT</a>
+                    <a href="project.html">PROJECTS</a>
+                    <a href="certificate.html">CERTIFICATES</a>
+                    <a href="contact.html" class="active">CONTACT</a>
+                </div>
+
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <div class="theme-btn-content">
+                        <i class="fa-solid fa-circle-half-stroke"></i>
+                        <span class="theme-text">LIGHT MODE</span>
+                    </div>
+                </button>
+
+                <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+
+            </nav>
+            
+            <div class="title-banner-container">
+                <div class="title-banner">
+                    <svg class="virgo-constellation" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+                        <polyline points="40,60 110,40 180,60 250,55 310,75 360,50" />
+                        <line x1="180" y1="60" x2="200" y2="95" />
+                        <line x1="250" y1="55" x2="270" y2="25" />
+                        <polyline points="200,95 280,90 310,75" />
+                        
+                        <circle cx="40" cy="60" r="3" class="bright-star" />
+                        <circle cx="110" cy="40" r="2.5" />
+                        <circle cx="180" cy="60" r="2.5" />
+                        <circle cx="200" cy="95" r="2" />
+                        <circle cx="250" cy="55" r="4" class="spica" /> 
+                        <circle cx="270" cy="25" r="2" />
+                        <circle cx="280" cy="90" r="2.5" />
+                        <circle cx="310" cy="75" r="3" />
+                        <circle cx="360" cy="50" r="2" />
+                    </svg>
+                    
+                    <h1 class="cosmic-text">CONTACT</h1>
+                </div>
+            </div>
+        </header>
+
+        <main class="contact-container">
+            <div class="contact-grid">
+                
+                <div class="contact-info-panel">
+                    <h2>Let's Connect!</h2>
+                    <p class="contact-desc">Got a question, an interesting project proposal, or just want to say hello? Drop a line via the form or through my digital touchpoints.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:piagabrielleescultura@email.com">piagabrielleescultura@email.com</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-brands fa-github"></i>
+                            <div>
+                                <span>GitHub</span>
+                                <a href="https://github.com/SGEscultura" target="_blank">github.com/SGEscultura</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <div>
+                                <span>LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/sophia-gabrielle-figuron-46779537a" target="_blank">linkedin.com/in/sophia-gabrielle-figuron</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-brands fa-facebook"></i>
+                            <div>
+                                <span>Facebook</span>
+                                <a href="https://facebook.com/sophia.gabrielle.figuron" target="_blank">facebook.com/sophia...</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <form class="contact-form" action="https://formspree.io/f/mzdlvbbw" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="username@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="send-btn">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="social-icons">
+                <a href="https://github.com/SGEscultura" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://facebook.com/sophia.gabrielle.figuron" target="_blank">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/sophia-gabrielle-figuron-46779537a/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="mailto:piagabrielleescultura@email.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2026 Sophia Figuron. Designed & Developed by Me. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script src="theme.js"></script>
+        <script src="contact.js"></script>
+    </body>
+</html>
