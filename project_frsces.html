@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset ="UTF-8">
+        <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>FRSCES ATTENDANCE &amp; MONITORING | SOPHIA FIGURON PORTFOLIO</title>
+        <meta name="description" content="FRSCES Attendance &amp; Monitoring System: a Java, JavaFX, and PostgreSQL desktop app that automates school attendance with QR code scanning.">
+        <link rel="icon" href="images/logo.png">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/banner.css">
+        <link rel="stylesheet" href="css/project-detail.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/icon.png" alt="Sophia Figuron - Home">
+                </a>
+                
+                <div class="nav-links">
+                    <a href="index.html">HOME</a>
+                    <a href="about.html">ABOUT</a>
+                    <a href="project.html" class="active">PROJECTS</a>
+                    <a href="certificate.html">CERTIFICATES</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <div class="theme-btn-content">
+                        <i class="fa-solid fa-circle-half-stroke"></i>
+                        <span class="theme-text">LIGHT MODE</span>
+                    </div>
+                </button>
+
+                <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+
+            </nav>
+            
+            <div class="title-banner-container">
+                <div class="title-banner">
+                    <svg class="virgo-constellation" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+                        <polyline points="40,60 110,40 180,60 250,55 310,75 360,50" />
+                        <line x1="180" y1="60" x2="200" y2="95" />
+                        <line x1="250" y1="55" x2="270" y2="25" />
+                        <polyline points="200,95 280,90 310,75" />
+                        
+                        <circle cx="40" cy="60" r="3" class="bright-star" />
+                        <circle cx="110" cy="40" r="2.5" />
+                        <circle cx="180" cy="60" r="2.5" />
+                        <circle cx="200" cy="95" r="2" />
+                        <circle cx="250" cy="55" r="4" class="spica" /> 
+                        <circle cx="270" cy="25" r="2" />
+                        <circle cx="280" cy="90" r="2.5" />
+                        <circle cx="310" cy="75" r="3" />
+                        <circle cx="360" cy="50" r="2" />
+                    </svg>
+                    
+                    <h3 class="cosmic-text">PROJECTS</h3>
+                </div>
+            </div>
+        </header>
+
+        <main class="project-detail-container">
+            <!-- Project Header Block -->
+            <section class="project-hero">
+                <h1 class="project-main-title">FRSCES Attendance & Monitoring System</h1>
+                <p class="project-subtitle">Desktop Attendance & Management Application</p>
+                
+                <div class="project-marquee-wrapper">
+                    <img src="images/home.png" alt="FRSCES Portal Gateway Home Screen" class="project-marquee-img">
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+            <!-- Two-Column Information Layout -->
+            <section class="project-info-grid">
+                <div class="info-left-col">
+                    <h2>Overview</h2>
+                    <p class="project-description">
+                        The FRSCES Attendance and Monitoring System is a dedicated desktop application designed to automate school attendance infrastructure through high-efficiency QR code scanning. It bridges administrators, teachers, students, and parents into a unified loop—enabling precise, real-time tracking, reliable database logging, and instant attendance auditing records.
+                    </p>
+
+                    <div class="contributions-box">
+                        <h3>My Contributions</h3>
+                        <ul class="contributions-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Real-time QR Code Processing Engine</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Native Webcam Hardware Integration</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Relational PostgreSQL Database Connectivity & Queries</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Responsive JavaFX Graphic User Interface Design</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Rigorous Unit Testing & Core Bug Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="info-right-col">
+                    <div class="tech-box">
+                        <h3>Technologies Used</h3>
+                        <div class="tech-tags-container">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">JavaFX</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">JDBC</span>
+                            <span class="tech-tag">MVC Architecture</span>
+                        </div>
+                    </div>
+
+                    <div class="repo-box">
+                        <h3>Source Access</h3>
+                        <a href="https://github.com/SGEscultura/FRSCES-Attendance-and-Monitoring-System" target="_blank" class="github-repo-btn">
+                            <i class="fa-brands fa-github"></i>
+                            <span>View GitHub Repository</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+            <!-- Apple-Style Product Cards Gallery Grid -->
+            <section class="project-gallery-section">
+                <h2>SYSTEM SCREENSHOTS</h2>
+                <p class="gallery-lead-text">Click on any window card to inspect the application layout in full detail.</p>
+                
+                <div class="apple-cards-grid">
+                    
+                    <div class="apple-card" data-lightbox-src="images/home.png" data-lightbox-caption="Main Dashboard Screen - Access routing for security guard scanning modules or admin dashboards.">
+                        <div class="apple-card-header">
+                            <span class="card-title">Main Dashboard</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/home.png" alt="Main Dashboard Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Initial entry point separating client scanner processes from the central administration controls.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Login Screen -->
+                    <div class="apple-card" data-lightbox-src="images/login.png" data-lightbox-caption="Sign In Screen">
+                        <div class="apple-card-header">
+                            <span class="card-title">Account Authentication</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/login.png" alt="Sign In Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Dedicated access validator managing secure session logs for authorized staff profiles.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Register Student -->
+                    <div class="apple-card" data-lightbox-src="images/register.png" data-lightbox-caption="Register Student">
+                        <div class="apple-card-header">
+                            <span class="card-title">Student Registration</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/register.png" alt="Register Student Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Administrative interface structured to add clean data records for new students into the system database.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Active QR Scanner -->
+                    <div class="apple-card" data-lightbox-src="images/scanner.png" data-lightbox-caption="Camera Scanner Window">
+                        <div class="apple-card-header">
+                            <span class="card-title">Live QR Scanner</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/scanner.png" alt="Camera Scanner Window">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Webcam video processing script decoding student tokens and generating real-time attendance entries.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: View Attendance Database -->
+                    <div class="apple-card" data-lightbox-src="images/view-attendance.png" data-lightbox-caption="Attendance Database View">
+                        <div class="apple-card-header">
+                            <span class="card-title">Attendance Record</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/view-attendance.png" alt="Live Attendance View">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Chronological system logs directly querying PostgreSQL to verify system check-ins and check-outs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Update Student Profile -->
+                    <div class="apple-card" data-lightbox-src="images/update-student.png" data-lightbox-caption="Update Profile">
+                        <div class="apple-card-header">
+                            <span class="card-title">Update Record</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/update-student.png" alt="Update Profile Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Data alteration portal targeting indexed IDs to maintain precise, up-to-date information parameters.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 7: Manage Deletions -->
+                    <div class="apple-card" data-lightbox-src="images/delete-student.png" data-lightbox-caption="Manage Deletions">
+                        <div class="apple-card-header">
+                            <span class="card-title">Manage Deletions</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/delete-student.png" alt="Manage Deletions Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Safe management node engineered to perform single queries or batch removal operations securely.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 8: Generate Student QR -->
+                    <div class="apple-card" data-lightbox-src="images/generate-qr.png" data-lightbox-caption="QR Generator Interface">
+                        <div class="apple-card-header">
+                            <span class="card-title">QR Code Generator</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/generate-qr.png" alt="QR Generator Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Automated deployment utility compiling student credentials into unique scannable graphic identities.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 9: Attendance Analytics -->
+                    <div class="apple-card" data-lightbox-src="images/summary-report.png" data-lightbox-caption="Attendance Summary Report">
+                        <div class="apple-card-header">
+                            <span class="card-title">Analytics Dashboard</span>
+                        </div>
+                        <div class="apple-card-body">
+                            <img src="images/summary-report.png" alt="Attendance Report Screen">
+                        </div>
+                        <div class="apple-card-footer">
+                            <p>Generates visual data charts, log compilations, and exportable data summaries for administration tracking.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Lightbox Interactive Modal Box -->
+        <div id="gallery-lightbox" class="lightbox-modal">
+            <span class="lightbox-close">&times;</span>
+            <div class="lightbox-content-wrapper">
+                <img id="lightbox-img" src="" alt="Enlarged Preview">
+                <p id="lightbox-caption"></p>
+            </div>
+        </div>
+
+        <footer class="site-footer">
+            <div class="social-icons">
+                <a href="https://github.com/SGEscultura" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://facebook.com/sophia.gabrielle.figuron" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.linkedin.com/in/sophia-gabrielle-figuron-46779537a/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:piagabrielleescultura@email.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2026 Sophia Figuron. Designed & Developed by Me. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script src="theme.js"></script>
+        <script src="project-frsces.js"></script>
+    </body>
+</html> 
