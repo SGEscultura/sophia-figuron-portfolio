@@ -1,0 +1,222 @@
+/* about.css: about.html only (resume layout). */
+
+.resume-wrapper {
+    display: flex;
+    gap: 50px;
+    margin-top: 60px;
+    background-color: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 24px;
+    padding: 40px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.resume-sidebar {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 30px;
+}
+
+.resume-profile h2 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #0d1e5a;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    transition: color 0.3s ease;
+}
+
+.resume-objective {
+    font-family: 'Segoe UI', sans-serif;
+    color: #2b454f;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 30px;
+    transition: color 0.3s ease;
+}
+
+.sidebar-block {
+    margin-bottom: 25px;
+}
+
+.sidebar-block h4 {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 700;
+    color: #0d1e5a;;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.sidebar-block p {
+    font-family: 'Segoe UI', sans-serif;
+    color: #2b454f;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.sidebar-block strong {
+    color: #19293d;
+    transition: color 0.3s ease;
+}
+
+.resume-main {
+    flex: 2.5;
+}
+
+.resume-section {
+    margin-bottom: 40px;
+}
+
+.resume-section h3 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #0d1e5a;
+    font-size: 30px;
+    letter-spacing: 1px;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.resume-item {
+    margin-bottom: 25px;
+}
+
+.resume-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.resume-title {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 700;
+    color: #19293d;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.resume-date {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    color: #36407b;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.resume-org {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 15px;
+    color: #ffffff;
+    display: block;
+    margin-top: 2px;
+    transition: color 0.3s ease;
+}
+
+.resume-bullets {
+    margin: 10px 0 0 0;
+    padding-left: 20px;
+}
+
+.resume-bullets li {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 15px;
+    color: #2b454f;
+    line-height: 1.6;
+    margin-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+body.dark-theme .resume-wrapper {
+    background-color: rgba(13, 19, 26, 0.4);
+}
+
+body.dark-theme .resume-profile h2,
+body.dark-theme .resume-title {
+    color: #add3ff;
+}
+
+body.dark-theme .resume-objective,
+body.dark-theme .resume-date,
+body.dark-theme .sidebar-block h4 {
+    color: #ecf4fe;
+}
+
+body.dark-theme .sidebar-block p,
+body.dark-theme .resume-org,
+body.dark-theme .resume-bullets li {
+    color: #ecf4fe;
+}
+
+body.dark-theme .sidebar-block strong {
+    color: #a9c6e8;
+}
+
+body.dark-theme .resume-section h3 {
+    color: #add3ff;
+}
+
+@media (max-width: 1024px) {
+    .resume-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .resume-sidebar {
+        border-right: none;
+        border-bottom: 1px solid rgba(62, 94, 127, 0.15);
+        padding-right: 0;
+        padding-bottom: 30px;
+        min-width: unset;
+    }
+}
+
+@media (max-width: 768px) {
+    /* ── Resume ── */
+
+    .resume-wrapper { padding: 24px 16px; }
+
+    .resume-profile h2 { font-size: 24px; }
+
+    .resume-section h3 { font-size: 22px; }
+}
+
+@media (max-width: 480px) {
+    .resume-wrapper { padding: 18px 12px; }
+
+    .resume-meta { flex-direction: column; gap: 2px; }
+}
+
+/* Global fallbacks for small device layouts */
+
+@media (max-width: 600px) {
+    .sidebar-block,
+    .resume-item {
+        width: 100% !important;
+        min-width: unset !important;
+    }
+}
+
+body.dark-theme .resume-sidebar {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Kill the horizontal line at the bottom of the sidebar in dark mode */
+
+body.dark-theme .resume-sidebar {
+    border-bottom: none !important;
+}
+
+body.dark-theme .resume-sidebar hr {
+    display: none !important;
+}
+
+body.dark-theme .sidebar-block {
+    border-bottom: none !important;
+}
