@@ -1,0 +1,249 @@
+/* certificates.css: certificate.html only (certificate cards). */
+
+.certs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 340px));
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 100px;
+}
+
+.cert-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 24px;
+    overflow: hidden;
+    clip-path: polygon(0 0, 100% 0, 100% 82%, 82% 100%, 0 100%);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, clip-path 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: cardEntrance 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cert-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 45%, rgba(255, 255, 255, 0.4) 50%, transparent 55%);
+    box-shadow: -2px -2px 5px rgba(0, 0, 0, 0.08);
+    border-radius: 0 0 24px 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.cert-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, transparent 45%, rgba(255, 255, 255, 0.4) 50%, rgba(255, 255, 255, 0.15) 55%);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.08);
+    border-radius: 24px 0 0 0;
+    opacity: 0;
+    transform: translate(-10px, -10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.cert-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%, 0 18%);
+}
+
+.cert-card:hover::after {
+    opacity: 0;
+    transform: translate(10px, 10px);
+}
+
+.cert-card:hover::before {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.cert-img-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 11;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cert-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.cert-card:hover .cert-img-wrapper img {
+    transform: scale(1.04);
+}
+
+.cert-info {
+    padding: 24px;
+}
+
+.cert-info h4 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: #152c4a;
+    font-family: 'Times New Roman', Times, serif;
+    transition: color 0.3s ease;
+}
+
+.cert-type {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #4b6671;
+    font-family: 'Segoe UI', sans-serif;
+    transition: color 0.3s ease;
+}
+
+.cert-issuer {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    font-style: italic;
+    transition: color 0.3s ease;
+}
+
+.cert-hours,
+.cert-date {
+    margin: 0 0 20px 0;
+    font-size: 14px;
+    color: #4b6671;
+    font-family: 'Segoe UI', sans-serif;
+    transition: color 0.3s ease;
+}
+
+.view-cert-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background-color: #3E5E7F;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.view-cert-btn:hover {
+    background-color: #2b435c;
+    transform: translateY(-2px);
+}
+
+@keyframes cardEntrance {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body.dark-theme .cert-card {
+    background-color: rgba(13, 19, 26, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+body.dark-theme .cert-info h4 {
+    color: #ffffff;
+}
+
+body.dark-theme .cert-type,
+body.dark-theme .cert-hours,
+body.dark-theme .cert-date {
+    color: #8ba5c4;
+}
+
+body.dark-theme .cert-issuer {
+    color: #d1dbe5;
+}
+
+body.dark-theme .view-cert-btn {
+    background-color: #8ba5c4;
+    color: #11161d;
+}
+
+body.dark-theme .view-cert-btn:hover {
+    background-color: #ffffff;
+}
+
+body.dark-theme .cert-card::after {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 45%, rgba(255, 255, 255, 0.25) 50%, transparent 55%);
+    box-shadow: -2px -2px 5px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme .cert-card::before {
+    background: linear-gradient(135deg, transparent 45%, rgba(255, 255, 255, 0.25) 50%, rgba(255, 255, 255, 0.05) 55%);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+    /* ── Certs grid ── */
+
+    .certs-container { padding: 0 16px; }
+
+    .certs-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cert-info h4 { font-size: 16px; }
+
+    .view-cert-btn { width: 100%; text-align: center; }
+
+    /* Keep sections inside the container wall limits */
+
+    .certs-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    /* Force structural project images/cards to auto-scale safely */
+
+    .certs-grid img {
+        width: 100% !important;
+        height: auto !important;
+    }
+}
+
+/* Global fallbacks for small device layouts */
+
+@media (max-width: 600px) {
+    .certs-grid {
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+    }
+}
+
+/* SoloLearn cards have no date/hours line, so give the button breathing room */
+.cert-issuer + .view-cert-btn {
+    margin-top: 14px;
+}
