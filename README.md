@@ -4,6 +4,12 @@ A responsive personal portfolio website built for **IT110: Web Systems and Techn
 
 **Live Website:** [https://sophia-figuron.vercel.app](https://sophia-figuron.vercel.app)
 
+## Pages
+- **Home (`index.html`):** Introduction, career goals, and personal journey in Information Technology.
+- **About (`about.html`):** Resume overview, technical and soft skills, work experience, and education timeline.
+- **Projects (`project.html` & `project_frsces.html`):** Project hub and full case study for the *FRSCES Attendance & Monitoring System*.
+- **Certificates (
+
 ## Features
 - **Responsive Multi-Page Layout:** Optimized for mobile (360 px) through desktop (1920 px) screens using semantic HTML5 and modular CSS.
 - **Dark / Light Theme Toggle:** Persistent theme switching across all pages via JavaScript.
