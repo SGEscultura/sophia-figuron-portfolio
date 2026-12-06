@@ -1,0 +1,207 @@
+/* projects.css: project.html only (projects hub card). */
+
+/* --- PROJECTS HUB LAYOUT --- */
+
+.projects-hub-container {
+    max-width: 1100px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.projects-hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 3rem;
+}
+
+/* --- THE MAIN HUB CARD LAYER --- */
+
+.main-project-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+body.dark-theme .main-project-card {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.main-project-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(0, 0, 0, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+body.dark-theme .main-project-card:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Image Wrapper Window Inside Card */
+
+.card-preview-window {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.02);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+body.dark-theme .card-preview-window {
+    background: rgba(255, 255, 255, 0.02);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.card-preview-window img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.5s ease;
+}
+
+.main-project-card:hover .card-preview-window img {
+    transform: scale(1.04);
+}
+
+/* Card Content Area */
+
+.card-details-content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.card-project-title {
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.card-project-type {
+    font-size: 0.88rem;
+    opacity: 0.5;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.card-project-tech {
+    font-size: 0.95rem;
+    opacity: 0.75;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Hub Action Button */
+
+.view-project-hub-btn {
+    text-decoration: none;
+    background: #000;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.9rem 1.2rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+body.dark-theme .view-project-hub-btn {
+    background: #fff;
+    color: #000;
+}
+
+.view-project-hub-btn:hover {
+    opacity: 0.9;
+}
+
+.view-project-hub-btn i {
+    transition: transform 0.2s ease;
+}
+
+.view-project-hub-btn:hover i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+    /* ── Projects hub ── */
+
+    .projects-hub-container { padding: 0 16px; margin: 2rem auto; }
+
+    .projects-hub-grid { gap: 2rem; }
+}
+
+@media (max-width: 480px) {
+    .card-preview-window { height: 160px; }
+
+    /* Keep sections inside the container wall limits */
+
+    .projects-hub-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    /* Force structural project images/cards to auto-scale safely */
+
+    .card-preview-window img,
+    .projects-hub-grid img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Project hub card */
+
+    .projects-hub-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .view-project-hub-btn { font-size: 0.85rem; padding: 0.75rem 1rem; }
+}
+
+/* Global fallbacks for small device layouts */
+
+@media (max-width: 600px) {
+    .projects-hub-grid {
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+    }
+}
+
+body.dark-theme .card-project-title,
+body.dark-theme .card-project-type,
+body.dark-theme .card-project-tech {
+    color: #ecf4fe;
+}
+
+body.dark-theme .card-project-title {
+    color: #add3ff;
+}
+
+/* Moved out of inline style attributes in project.html */
+.projects-hub-grid {
+    justify-content: center;
+}
+.main-project-card {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* Body text matches the sans-serif used on the other pages; headings stay serif */
+.projects-hub-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.projects-hub-container h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
